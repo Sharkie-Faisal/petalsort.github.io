@@ -3,129 +3,83 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Petal Sort - Sort the petals. Watch them bloom.</title>
-  <meta name="description" content="Petal Sort is a calm flower-sorting puzzle game for Android by Ideonix Studios. Move petals between glass vases until every vase holds one flower and blooms.">
-  <meta property="og:title" content="Petal Sort - Sort the petals. Watch them bloom.">
-  <meta property="og:description" content="A calm flower-sorting puzzle. Fill every vase with one flower and watch it bloom.">
-  <meta property="og:image" content="assets/shots/home.jpg">
-  <meta name="theme-color" content="#fff4f8">
+  <title>Petal Sort - a flower shop puzzle game</title>
+  <meta name="description" content="Petal Sort is a calm flower-sorting puzzle for Android by Ideonix Studios. Sort mixed flowers between glass vases until every vase holds one kind and blooms.">
+  <meta property="og:title" content="Petal Sort - a flower shop puzzle game">
+  <meta property="og:description" content="Sort the flowers. Watch them bloom.">
+  <meta property="og:image" content="https://sharkie-faisal.github.io/petalsort.github.io/assets/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#3b2115">
   <link rel="icon" href="assets/icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/Fraunces-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="home">
 
+<div class="shopfront">
+  <div class="sign">
+    <div class="wrap"><img src="assets/studio_logo_light.webp" alt="Ideonix Studios" width="480" height="159"></div>
+  </div>
+  <div class="awning" aria-hidden="true"></div>
+</div>
+
 <header class="hero">
+  <div class="shutter" aria-hidden="true"><img src="assets/shutter_handle.webp" alt="" width="300" height="78"></div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <div class="brand">
-        <img class="brand-logo" src="assets/logo.png" alt="Petal Sort" width="720" height="164">
-      </div>
-      <p class="tagline">Sort the petals. Watch them bloom.</p>
-      <p class="lede">A calm flower-sorting puzzle. Move petals between glass vases until each vase holds a single flower,
-        then watch it burst into bloom.</p>
-      <div class="cta">
-        <a class="play-btn" href="https://play.google.com/store/apps/details?id=com.IdeonixStudios.petalsort">
-          <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M4.5 2.6c-.3.3-.5.8-.5 1.4v16c0 .6.2 1.1.5 1.4l9.1-9.4-9.1-9.4zm10.4 10.8-2.3 2.4-7.2 7.4c.4.1.9 0 1.4-.3l9.6-5.6-1.5-3.9zm4.6-2.7-2.9-1.7-2.5 2.6 2.5 2.6 2.9-1.7c1.1-.6 1.1-1.2 0-1.8zM6.8 1.1c-.5-.3-1-.4-1.4-.3l7.2 7.4 2.3 2.4 1.5-1.6-9.6-7.9z"/></svg>
-          <span><small>Get it on</small>Google Play</span>
-        </a>
-        <span class="cta-note">Free to play · Android</span>
-      </div>
+      <h1><img src="assets/logo.webp" alt="Petal Sort" width="861" height="421"></h1>
+      <p class="tagline">Sort the flowers. Watch them bloom.</p>
+      <p class="lede">Your flower shop is full of mixed-up vases. Move the flowers until every vase holds just one kind.</p>
+      <span class="store soon">Coming soon to Google Play</span>
     </div>
-    <div class="hero-phone">
-      <img src="assets/shots/play.jpg" alt="A Petal Sort level: glass vases on wooden shelves, petals being sorted and a rose in full bloom" width="540" height="1080">
-    </div>
+    <img class="bouquet" src="assets/bouquet.webp" alt="A bouquet of roses, sunflowers, lavender and marigolds in a glass vase" width="760" height="738">
   </div>
-  <svg class="hero-wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 70 C 240 20, 480 120, 720 70 S 1200 20, 1440 70" fill="none" stroke="#ec70a6" stroke-width="10" stroke-linecap="round"/>
-    <path d="M0 92 C 240 42, 480 142, 720 92 S 1200 42, 1440 92" fill="none" stroke="#9b7be0" stroke-width="10" stroke-linecap="round"/>
-  </svg>
+  <div class="counter-top" aria-hidden="true"></div>
 </header>
 
-<main class="wrap">
-
-  <section class="section">
-    <h2 class="section-title">How to play</h2>
-    <ol class="steps">
-      <li>
-        <span class="step-num">1</span>
-        <h3>Tap a vase</h3>
-        <p>Tap a vase to lift its top petals, then tap another vase to drop them in.</p>
-      </li>
-      <li>
-        <span class="step-num">2</span>
-        <h3>Match the flowers</h3>
-        <p>Petals can only land on the same flower or in an empty vase, so plan a few moves ahead.</p>
-      </li>
-      <li>
-        <span class="step-num">3</span>
-        <h3>Watch them bloom</h3>
-        <p>A full vase of one flower blooms. Bloom them all to finish the bouquet.</p>
-      </li>
-    </ol>
-  </section>
-
-  <section class="section">
-    <h2 class="section-title">See it in action</h2>
-    <div class="shots" tabindex="0" aria-label="Screenshots">
-      <figure><img src="assets/shots/home.jpg" alt="Home screen with three vases in bloom" loading="lazy" width="540" height="1080"><figcaption>A calm, cozy home</figcaption></figure>
-      <figure><img src="assets/shots/play.jpg" alt="A level in progress" loading="lazy" width="540" height="1080"><figcaption>Sort every petal</figcaption></figure>
-      <figure><img src="assets/shots/win.jpg" alt="Level complete with three stars" loading="lazy" width="540" height="1080"><figcaption>In full bloom</figcaption></figure>
-      <figure><img src="assets/shots/map.jpg" alt="Garden level map" loading="lazy" width="540" height="1080"><figcaption>Garden after garden</figcaption></figure>
+<main>
+  <section class="wrap how">
+    <div class="how-phone"><img src="assets/shots/play.jpg" alt="A level in progress: glass vases of mixed flowers in a wooden cabinet" width="540" height="1080" loading="lazy"></div>
+    <div>
+      <h2>How to play</h2>
+      <ol>
+        <li><h3>Tap a vase</h3><p>Its top flowers lift out. Tap another vase to drop them in.</p></li>
+        <li><h3>Match the flowers</h3><p>Flowers only land on their own kind or in an empty vase, so think a move or two ahead.</p></li>
+        <li><h3>Fill it to make it bloom</h3><p>A vase full of one flower bursts into bloom. Bloom them all to finish the bouquet.</p></li>
+      </ol>
+      <p class="calm">No timer and no lives. Stuck? Undo, take a hint, add a vase or shuffle.</p>
     </div>
   </section>
 
-  <section class="section">
-    <h2 class="section-title">Why players love it</h2>
-    <div class="features">
-      <article class="feature">
-        <span class="feat-icon" style="--c:#6fae7e"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></span>
-        <h3>Relaxing by design</h3>
-        <p>No timers and unlimited retries. Take each puzzle at your own pace.</p>
-      </article>
-      <article class="feature">
-        <span class="feat-icon" style="--c:#5f9de6"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span>
-        <h3>Daily Bloom</h3>
-        <p>A fresh puzzle every day. Solve it to grow your streak and earn bonus coins.</p>
-      </article>
-      <article class="feature">
-        <span class="feat-icon" style="--c:#e8a920"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.5.4.8.9.9 1.6V16h5.2v-.5c.1-.7.4-1.2.9-1.6A6 6 0 0 0 12 3z"/></svg></span>
-        <h3>Helpful power-ups</h3>
-        <p>Stuck? Undo a move, get a hint, add an extra vase or shuffle the petals.</p>
-      </article>
-      <article class="feature">
-        <span class="feat-icon" style="--c:#9660ce"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg></span>
-        <h3>Hard bouquets</h3>
-        <p>Every tenth level is a tougher arrangement with double the coins.</p>
-      </article>
-      <article class="feature">
-        <span class="feat-icon" style="--c:#9b7be0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a5 5 0 0 1-.6-10 6 6 0 0 1 11.4 1.6A4.2 4.2 0 0 1 17 18z"/></svg></span>
-        <h3>Cloud save</h3>
-        <p>Progress is saved to your Google Play Games account, so a new phone picks up where you left off.</p>
-      </article>
-      <article class="feature">
-        <span class="feat-icon" style="--c:#ec70a6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11V5a2 2 0 0 1 4 0v5l4.3.9a2 2 0 0 1 1.6 2.2l-.6 4.4A3 3 0 0 1 15.3 20H11a3 3 0 0 1-2.4-1.2L5.5 14.6a1.6 1.6 0 0 1 2.3-2.2z"/></svg></span>
-        <h3>One-finger play</h3>
-        <p>Every move is a single tap. Perfect for a quick break or a long, calm session.</p>
-      </article>
+  <section class="wrap">
+    <h2>It gets trickier as you go</h2>
+    <p class="sub">New ideas join in level by level, and each one is explained when it first appears.</p>
+    <div class="challenges">
+      <figure><img src="assets/challenges/buds.webp" alt="" width="760" height="420" loading="lazy"><figcaption><strong>Closed buds</strong>You can't see which flower it is until the ones above it move.</figcaption></figure>
+      <figure><img src="assets/challenges/frozen.webp" alt="" width="760" height="420" loading="lazy"><figcaption><strong>Frozen vases</strong>The number counts down with every move until the ice melts.</figcaption></figure>
+      <figure><img src="assets/challenges/orders.webp" alt="" width="760" height="420" loading="lazy"><figcaption><strong>Customer orders</strong>Bloom the flowers in the order your customer asks for.</figcaption></figure>
+      <figure><img src="assets/challenges/locked.webp" alt="" width="760" height="420" loading="lazy"><figcaption><strong>Locked vases</strong>Bloom the flower on the lock to open it.</figcaption></figure>
+      <figure><img src="assets/challenges/picky.webp" alt="" width="760" height="420" loading="lazy"><figcaption><strong>Picky vases</strong>This vase only accepts the flower on its tag.</figcaption></figure>
+      <figure><img src="assets/challenges/thorny.webp" alt="" width="760" height="420" loading="lazy"><figcaption><strong>Thorny vases</strong>Flowers can come out, but nothing can go in.</figcaption></figure>
     </div>
   </section>
 
-  <section class="section closing">
-    <h2>Ready to bloom?</h2>
-    <a class="play-btn" href="https://play.google.com/store/apps/details?id=com.IdeonixStudios.petalsort">
-      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M4.5 2.6c-.3.3-.5.8-.5 1.4v16c0 .6.2 1.1.5 1.4l9.1-9.4-9.1-9.4zm10.4 10.8-2.3 2.4-7.2 7.4c.4.1.9 0 1.4-.3l9.6-5.6-1.5-3.9zm4.6-2.7-2.9-1.7-2.5 2.6 2.5 2.6 2.9-1.7c1.1-.6 1.1-1.2 0-1.8zM6.8 1.1c-.5-.3-1-.4-1.4-.3l7.2 7.4 2.3 2.4 1.5-1.6-9.6-7.9z"/></svg>
-      <span><small>Get it on</small>Google Play</span>
-    </a>
+  <section class="wrap">
+    <h2>Step inside the shop</h2>
+    <div class="shots" tabindex="0" role="group" aria-label="Screenshots">
+      <figure><img src="assets/shots/home.jpg" alt="Home screen: a bouquet in the flower shop" loading="lazy" width="540" height="1080"><figcaption>Open the shop</figcaption></figure>
+      <figure><img src="assets/shots/new.jpg" alt="A card explaining a new challenge" loading="lazy" width="540" height="1080"><figcaption>Meet a new challenge</figcaption></figure>
+      <figure><img src="assets/shots/win.jpg" alt="Level complete with a finished bouquet" loading="lazy" width="540" height="1080"><figcaption>Finish the bouquet</figcaption></figure>
+      <figure><img src="assets/shots/map.jpg" alt="The level map" loading="lazy" width="540" height="1080"><figcaption>Pick your next level</figcaption></figure>
+    </div>
   </section>
-
 </main>
 
-<footer class="site-footer">
+<footer class="counter">
   <div class="wrap">
-    <nav class="footer-links">
+    <h2>A new Daily Bloom puzzle every day</h2>
+    <span class="store soon">Coming soon to Google Play</span>
+    <nav>
       <a href="privacy.html">Privacy Policy</a>
       <a href="terms.html">Terms of Service</a>
       <a href="mailto:IdeonixStudios@gmail.com">Contact support</a>
