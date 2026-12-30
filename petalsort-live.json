@@ -29,7 +29,7 @@
     { "key": "banner_menus", "value": "true" },
     { "key": "banner_gameplay", "value": "true" },
     { "key": "mon_rw_cap", "value": "0" },
-    { "key": "wb_enabled", "value": "false" },
+    { "key": "wb_enabled", "value": "true" },
     { "key": "wb_first", "value": "3" },
     { "key": "wb_every", "value": "2" },
     { "key": "wb_size", "value": "auto" },
