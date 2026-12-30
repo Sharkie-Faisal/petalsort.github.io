@@ -1,15 +1,15 @@
 {
   "entries": [
     { "key": "econ_reward_mult", "value": "1.0" },
-    { "key": "start_coins", "value": "200" },
-    { "key": "start_undos", "value": "3" },
+    { "key": "start_coins", "value": "0" },
+    { "key": "start_undos", "value": "0" },
     { "key": "econ_win_coins", "value": "10" },
     { "key": "econ_hard_coins", "value": "20" },
-    { "key": "cost_undo", "value": "50" },
-    { "key": "cost_hint", "value": "75" },
+    { "key": "cost_undo", "value": "60" },
+    { "key": "cost_hint", "value": "120" },
     { "key": "cost_vase", "value": "150" },
     { "key": "cost_shuffle", "value": "200" },
-    { "key": "free_undos", "value": "1" },
+    { "key": "free_undos", "value": "0" },
     { "key": "daily_enabled", "value": "true" },
 
     { "key": "event_text", "value": "" },
